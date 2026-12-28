@@ -1,0 +1,22 @@
+@relation transactions
+
+@attribute Bread {t}
+@attribute Peanuts {t}
+@attribute Milk {t}
+@attribute Fruit {t}
+@attribute Jam {t}
+@attribute Soda {t}
+@attribute Chips {t}
+@attribute Steak {t}
+@attribute Cheese {t}
+@attribute Yogurt {t}
+
+@data
+t,t,t,t,t,?,?,?,?,?
+t,?,t,t,t,t,t,?,?,?
+t,?,?,?,t,t,t,t,?,?
+?,t,t,t,t,t,?,?,?,?
+t,?,t,?,t,t,t,?,?,?
+?,?,t,t,?,t,t,?,?,?
+?,t,t,t,?,t,?,?,?,?
+?,t,?,t,?,?,?,?,t,t
